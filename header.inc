@@ -75,5 +75,5 @@
 
         <span class="navbar-brand fw-bold">
           <img class="d-inline-block" src='./img/pow.png' alt="Comic Ink Logo">
-          Comics Ink
+          Comic Ink
         </span>
