@@ -10,11 +10,14 @@ logs/
 .cache/
 
 bootstrap.php
+.env
 .env*
 !.env.example
 
 /vendor/
-auth.json
+/composer
+/composer.phar
+/auth.json
 
 *.log
 *.bak
