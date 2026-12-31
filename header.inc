@@ -6,7 +6,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <title>CoMiCs InK</title>
+  <title>CoMiC InK</title>
   <meta name="description" content="Explore iconic comic books, graphic novels, and conventions with Comic Ink: a dynamic, accessible platform for enthusiasts and collectors.">
 
   <meta property="og:title" content="Comic Ink - Explore Comics, Graphic Novels & Pop Culture" />
