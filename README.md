@@ -205,5 +205,3 @@ Search provider not finding results:
 Resume behavior not applied:
 - confirm `--resume` is set
 - confirm output CSV exists and includes matching `id` values
-
-test
