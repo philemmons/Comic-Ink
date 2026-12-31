@@ -8,4 +8,15 @@ __pycache__/
 *.audit.csv
 logs/
 .cache/
+
 bootstrap.php
+.env*
+!.env.example
+
+/vendor/
+auth.json
+
+*.log
+*.bak
+*.old
+*.backup
